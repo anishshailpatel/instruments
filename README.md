@@ -13,7 +13,7 @@ Ten thinking tools. Each one works two ways: embedded by iframe inside the note 
 | `ten-projects.html` | Ten two-month projects | What estimates mean (built 2026-11-14, embedded 2026-11-14) |
 | `one-person.html` | The pile in front of one person | Human bottlenecks (built 2026-11-15, embedded 2026-11-15) |
 | `ordinary-months.html` | Twelve ordinary months | Reading the numbers (built 2026-11-16, embedded 2026-11-16) |
-| `two-corners.html` | Two corners | Ugly algebra, still a draft in the vault (built 2026-11-30, not yet pushed or embedded) |
+| `two-corners.html` | Two corners | Ugly algebra, still a draft in the vault (built and pushed 2026-11-30, embedded in the draft only) |
 
 Filenames are stable and no longer match the tools' names, because the embed URLs had to keep working through renames. The link in each file's header is the thing that tracks the note.
 
