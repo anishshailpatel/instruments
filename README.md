@@ -1,6 +1,6 @@
 # Instruments
 
-Nine thinking tools. Each one works two ways: embedded by iframe inside the note on anishpatel.co that explains it, and on its own, opened directly, where it carries its own name, the question it answers and a link to that note (AP's call, 2026-09-29: the tools should make sense in isolation, so they can be reused or gathered into a library of thinking tools later). They are the only files that ever go to the public origin.
+Ten thinking tools. Each one works two ways: embedded by iframe inside the note on anishpatel.co that explains it, and on its own, opened directly, where it carries its own name, the question it answers and a link to that note (AP's call, 2026-09-29: the tools should make sense in isolation, so they can be reused or gathered into a library of thinking tools later). They are the only files that ever go to the public origin.
 
 | File | Tool | Note that explains it |
 |---|---|---|
@@ -13,6 +13,7 @@ Nine thinking tools. Each one works two ways: embedded by iframe inside the note
 | `ten-projects.html` | Ten two-month projects | What estimates mean (built 2026-11-14, embedded 2026-11-14) |
 | `one-person.html` | The pile in front of one person | Human bottlenecks (built 2026-11-15, embedded 2026-11-15) |
 | `ordinary-months.html` | Twelve ordinary months | Reading the numbers (built 2026-11-16, embedded 2026-11-16) |
+| `two-corners.html` | Two corners | Ugly algebra, still a draft in the vault (built 2026-11-30, not yet pushed or embedded) |
 
 Filenames are stable and no longer match the tools' names, because the embed URLs had to keep working through renames. The link in each file's header is the thing that tracks the note.
 
@@ -66,6 +67,7 @@ Remeasured 2026-11-02 for the four embedded tools, after the cards, working pane
 | `ten-projects.html` | 595 | 670 | new |
 | `one-person.html` | 726 | 815 | new |
 | `ordinary-months.html` | 456 | 515 | new |
+| `two-corners.html` | 572 | 640 | new |
 
 The net of the 2026-10-10 changes was close to nothing: the prose that came out paid for the spine that went in. The 2026-11-02 pass took a further 130 to 230px out of three of the four.
 
