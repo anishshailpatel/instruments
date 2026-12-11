@@ -7,28 +7,30 @@
 <title>Ten two-month projects</title>
 <meta name="description" content="Each of these projects is estimated at two months. Run them, and add up how long they actually took.">
 <script>if (window.top === window.self || /[?&]solo=1/.test(location.search)) document.documentElement.classList.add("solo");</script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Roboto+Mono:wght@400;500;700&display=swap">
 <style>
 :root {
-  --paper: #faf8f4; --panel: #fffefb; --ink: #1d1d1b; --ink-heading: #4f4a42; --ink-soft: #5a5850; --ink-faint: #67645c; --ink-mute: #6f6c64; --rule: #e2ded6; --rule-firm: #cfcac0; --field: #fffefb;
-  --accent: #b8323a; --accent-text: #a8232b; --accent-soft: rgba(184, 50, 58, 0.10); --thumb-ring: #faf8f4;
+  --paper: #fdfcf8; --panel: #ffffff; --ink: #24211c; --ink-heading: #24211c; --ink-soft: #57524a; --ink-faint: #625d55; --ink-mute: #6b665d; --rule: #e1ddd3; --rule-firm: #c4beb1; --field: #ffffff;
+  --accent: #2c4f86; --accent-text: #1f3559; --accent-soft: rgba(44, 79, 134, 0.10); --thumb-ring: #fdfcf8;
   /* the pack's own colours: duller than the accent so they read as quoted, not endorsed */
   --good: #4a7a5c; --bad: #96604f; --warn: #7d6220; --good-bg: rgba(74, 122, 92, 0.09); --bad-bg: rgba(150, 96, 79, 0.09); --warn-bg: rgba(190, 150, 50, 0.14);
-  /* the host site runs on Inter, so the exhibits do too */
-  --serif: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --mono: "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+  /* Style 5, AP 2026-12-11: the site's body is Zilla Slab and its headings, tables and labels are
+     Roboto Mono, so the exhibits use the same pair. Labels, controls and figures are mono; the
+     little running text is slab. */
+  --serif: "Zilla Slab", Rockwell, Georgia, serif;
+  --sans: "Roboto Mono", "Cascadia Mono", Consolas, monospace;
+  --mono: "Roboto Mono", "Cascadia Mono", Consolas, monospace;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #17181b; --panel: #1d1f23; --ink: #e6e5e1; --ink-heading: #c6c2ba; --ink-soft: #a8a59d; --ink-faint: #9a978f; --ink-mute: #918e86; --rule: #2e3035; --rule-firm: #3d4047; --field: #1f2125;
-    --accent: #f79491; --accent-text: #f79491; --accent-soft: rgba(247, 148, 145, 0.14); --thumb-ring: #17181b;
+    --paper: #16171a; --panel: #1c1d21; --ink: #e7e5df; --ink-heading: #e7e5df; --ink-soft: #aaa69d; --ink-faint: #9c988f; --ink-mute: #938f86; --rule: #2f3136; --rule-firm: #41444a; --field: #1e2024;
+    --accent: #9fb6db; --accent-text: #9fb6db; --accent-soft: rgba(159, 182, 219, 0.14); --thumb-ring: #16171a;
     --good: #7d9d88; --bad: #b08d80; --warn: #c2a25a; --good-bg: rgba(125, 157, 136, 0.12); --bad-bg: rgba(176, 141, 128, 0.12); --warn-bg: rgba(194, 162, 90, 0.14);
   }
 }
 :root[data-theme="dark"] {
-  --paper: #17181b; --panel: #1d1f23; --ink: #e6e5e1; --ink-heading: #c6c2ba; --ink-soft: #a8a59d; --ink-faint: #9a978f; --ink-mute: #918e86; --rule: #2e3035; --rule-firm: #3d4047; --field: #1f2125;
-  --accent: #f79491; --accent-text: #f79491; --accent-soft: rgba(247, 148, 145, 0.14); --thumb-ring: #17181b;
+  --paper: #16171a; --panel: #1c1d21; --ink: #e7e5df; --ink-heading: #e7e5df; --ink-soft: #aaa69d; --ink-faint: #9c988f; --ink-mute: #938f86; --rule: #2f3136; --rule-firm: #41444a; --field: #1e2024;
+  --accent: #9fb6db; --accent-text: #9fb6db; --accent-soft: rgba(159, 182, 219, 0.14); --thumb-ring: #16171a;
   --good: #7d9d88; --bad: #b08d80; --warn: #c2a25a; --good-bg: rgba(125, 157, 136, 0.12); --bad-bg: rgba(176, 141, 128, 0.12); --warn-bg: rgba(194, 162, 90, 0.14);
 }
 * { box-sizing: border-box; }
@@ -60,43 +62,43 @@ p { margin: 0; }
 .layer { display: flex; flex-direction: column; gap: 0.6rem; }
 
 /* layer one: the pack, quoted rather than endorsed */
-.card { display: grid; gap: 0.6rem 1rem; padding: 0.9rem 1rem; background: var(--panel); border: 1px dashed var(--rule-firm); border-radius: 6px; font-family: var(--sans); max-width: 430px; }
+.card { display: grid; gap: 0.6rem 1rem; padding: 0.9rem 1rem; background: var(--panel); border: 1px dashed var(--rule-firm); border-radius: 0; font-family: var(--sans); max-width: 430px; }
 .card.c2 { grid-template-columns: 1fr 1fr; } .card.c3 { grid-template-columns: 1fr 1fr 1fr; } .card.c4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
 @media (max-width: 480px) { .card.c4 { grid-template-columns: 1fr 1fr; } }
 .card .k { display: block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 0.15rem; }
-.card .v { display: block; font-size: 1.35rem; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; color: var(--ink); }
-.card .d { display: inline-block; margin-top: 0.25rem; font-size: 0.78rem; font-weight: 600; padding: 0.1rem 0.45rem; border-radius: 3px; font-variant-numeric: tabular-nums; }
+.card .v { display: block; font-family: var(--serif); font-size: 1.3rem; font-weight: 600; line-height: 1.15; font-variant-numeric: lining-nums tabular-nums; color: var(--ink); }
+.card .d { display: inline-block; margin-top: 0.25rem; font-size: 0.72rem; font-weight: 600; padding: 0.1rem 0.45rem; border-radius: 0; font-variant-numeric: tabular-nums; }
 .card .d.good { color: var(--good); background: var(--good-bg); } .card .d.bad { color: var(--bad); background: var(--bad-bg); } .card .d.flat { color: var(--ink-soft); background: var(--rule); }
-.card .tag { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 3px; }
+.card .tag { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 0; }
 .card .tag.good { color: var(--good); background: var(--good-bg); } .card .tag.warn { color: var(--warn); background: var(--warn-bg); } .card .tag.bad { color: var(--bad); background: var(--bad-bg); }
 .card .row { grid-column: 1 / -1; overflow-x: auto; }
 .card table { border-collapse: collapse; font-size: 0.78rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .card table th { font-weight: 500; color: var(--ink-mute); padding: 0 0.45rem 0.15rem 0; text-align: right; }
 .card table td { padding: 0 0.45rem 0 0; text-align: right; color: var(--ink); }
 .card table th:first-child, .card table td:first-child { text-align: left; }
-.card .note { display: block; margin-top: 0.25rem; font-size: 0.78rem; color: var(--ink-soft); }
+.card .note { display: block; margin-top: 0.25rem; font-family: var(--serif); font-size: 0.9rem; line-height: 1.3; color: var(--ink-soft); }
 
 /* layer two: the instrument. The case strip carries the tool's own parameters, essay figures as defaults */
-.case { display: flex; flex-wrap: wrap; gap: 0.45rem 0.9rem; align-items: flex-end; font-family: var(--sans); font-size: 0.8rem; color: var(--ink-soft); padding: 0.6rem 0.75rem 0.65rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); }
+.case { display: flex; flex-wrap: wrap; gap: 0.45rem 0.9rem; align-items: flex-end; font-family: var(--sans); font-size: 0.8rem; color: var(--ink-soft); padding: 0.6rem 0.75rem 0.65rem; border: 1px solid var(--rule); border-radius: 0; background: var(--panel); }
 .case .case-label { flex-basis: 100%; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-mute); }
 .case .cf { display: flex; flex-direction: column; gap: 0.15rem; }
 .case .cf > span:first-child { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.04em; color: var(--ink-mute); line-height: 1.2; }
 .case .in { display: flex; align-items: center; gap: 0.2rem; }
 .case .in b { font-weight: 500; color: var(--ink-mute); }
-.case input, .stage input { font: inherit; font-family: var(--sans); font-size: 0.9rem; font-weight: 600; color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 4px; padding: 0.3rem 0.4rem; width: 5.6em; min-height: 36px; font-variant-numeric: tabular-nums; -moz-appearance: textfield; }
+.case input, .stage input { font: inherit; font-family: var(--sans); font-size: 0.9rem; font-weight: 600; color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 0; padding: 0.3rem 0.4rem; width: 5.6em; min-height: 36px; font-variant-numeric: tabular-nums; -moz-appearance: textfield; }
 .case input::-webkit-inner-spin-button, .stage input::-webkit-inner-spin-button { -webkit-appearance: none; }
 .case input:focus-visible, .stage input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.case .reset { margin-left: auto; align-self: flex-end; font: inherit; font-family: var(--sans); font-size: 0.75rem; font-weight: 500; color: var(--ink-soft); background: none; border: 1px solid var(--rule); border-radius: 4px; padding: 0.35rem 0.7rem; min-height: 36px; cursor: pointer; }
+.case .reset { margin-left: auto; align-self: flex-end; font: inherit; font-family: var(--sans); font-size: 0.75rem; font-weight: 500; color: var(--ink-soft); background: none; border: 1px solid var(--rule); border-radius: 0; padding: 0.35rem 0.7rem; min-height: 36px; cursor: pointer; }
 .case .reset:hover { color: var(--accent-text); border-color: var(--accent); }
 .case .derived { flex-basis: 100%; font-size: 0.78rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .stage input { width: 100%; text-align: center; padding: 0.3rem 0.2rem; }
 @media (max-width: 480px) { .case input, .stage input { font-size: 16px; } .stage input { text-align: right; } }
 .tool { display: flex; flex-direction: column; gap: 0.9rem; max-width: 430px; }
 .tool svg { width: 100%; height: auto; display: block; color: var(--ink); overflow: hidden; }
-.tool svg text { font-family: var(--sans); }
+.tool svg text { font-family: var(--serif); font-variant-numeric: lining-nums; }
 button:focus-visible, nav.contents a:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .controls { display: flex; flex-direction: column; gap: 0.4rem; }
-.control { display: flex; flex-direction: column; gap: 0.3rem; font-family: var(--sans); font-size: 0.9rem; color: var(--ink-soft); }
+.control { display: flex; flex-direction: column; gap: 0.3rem; font-family: var(--serif); font-size: 1.02rem; color: var(--ink-soft); }
 .control label output, .control label b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
 .control .aside { color: var(--ink-mute); }
 input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 44px; margin: 0; background: transparent; cursor: pointer; touch-action: pan-y; }
@@ -108,7 +110,7 @@ input[type="range"]:focus-visible { outline: none; }
 input[type="range"]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 1px var(--accent); }
 input[type="range"]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 1px var(--accent); }
 .seg { display: flex; flex-wrap: wrap; gap: 0.35rem; font-family: var(--sans); font-size: 0.85rem; }
-.seg label { border: 1px solid var(--rule); border-radius: 4px; padding: 0.5rem 0.75rem; cursor: pointer; color: var(--ink-soft); min-height: 44px; display: flex; align-items: center; background: var(--field); }
+.seg label { border: 1px solid var(--rule); border-radius: 0; padding: 0.5rem 0.75rem; cursor: pointer; color: var(--ink-soft); min-height: 44px; display: flex; align-items: center; background: var(--field); }
 .seg input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .seg input:checked + span { color: var(--ink); font-weight: 600; }
 .seg label:has(input:checked) { border-color: var(--accent); color: var(--ink); box-shadow: inset 0 0 0 1px var(--accent); }
@@ -117,7 +119,7 @@ input[type="range"]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px var(
 .readout .n { font-weight: 600; }
 /* a readout that only restates numbers already on screen is kept for screen readers and hidden from sight (AP, 2026-10-10: keep text inside the tools to a minimum) */
 .readout.sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.btn { font: inherit; font-family: var(--sans); font-size: 0.85rem; font-weight: 500; color: var(--accent-text); background: none; border: 1px solid var(--accent); border-radius: 4px; padding: 0.55rem 0.8rem; min-height: 44px; cursor: pointer; }
+.btn { font: inherit; font-family: var(--sans); font-size: 0.85rem; font-weight: 500; color: var(--accent-text); background: none; border: 1px solid var(--accent); border-radius: 0; padding: 0.55rem 0.8rem; min-height: 44px; cursor: pointer; }
 .btn.quiet { color: var(--ink-soft); border-color: var(--rule); }
 /* funnel stages */
 .stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; font-family: var(--sans); font-size: 0.8rem; }
@@ -129,7 +131,7 @@ input[type="range"]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px var(
 .stage .fld b { font-size: 0.7rem; font-weight: 500; color: var(--ink-mute); white-space: nowrap; }
 .stage-note { margin: 0; font-family: var(--sans); font-size: 0.8rem; line-height: 1.45; color: var(--ink-soft); }
 .stage-note b { color: var(--ink); font-weight: 600; }
-.stage input { font: inherit; font-family: var(--sans); font-size: 0.9rem; font-weight: 600; color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 4px; padding: 0.3rem 0.4rem; width: 100%; min-width: 0; min-height: 36px; font-variant-numeric: tabular-nums; text-align: right; -moz-appearance: textfield; }
+.stage input { font: inherit; font-family: var(--sans); font-size: 0.9rem; font-weight: 600; color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 0; padding: 0.3rem 0.4rem; width: 100%; min-width: 0; min-height: 36px; font-variant-numeric: tabular-nums; text-align: right; -moz-appearance: textfield; }
 .stage input::-webkit-inner-spin-button { -webkit-appearance: none; }
 .stage input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 @media (max-width: 480px) { .stages { grid-template-columns: 1fr; gap: 0.7rem; } .stage input { font-size: 16px; } }
@@ -145,7 +147,7 @@ input[type="range"]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px var(
 .board td.on { color: var(--accent-text); }
 
 /* layer three: the working */
-details.working { border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); max-width: 430px; font-family: var(--sans); }
+details.working { border: 1px solid var(--rule); border-radius: 0; background: var(--panel); max-width: 430px; font-family: var(--sans); }
 details.working summary { cursor: pointer; padding: 0.7rem 1rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); list-style: none; }
 details.working summary::-webkit-details-marker { display: none; }
 details.working summary::before { content: "+"; display: inline-block; width: 1.2em; color: var(--accent-text); font-weight: 600; }
@@ -157,10 +159,10 @@ details.working .w p:last-child { margin: 0; }
    than folded into the working. Every term is named in words and carries its live
    number, so a reader who never opens the drawer still sees what drives the answer.
    Taken from john.fun/elevators, whose scoring panel does the same for its optimiser. */
-.spine { max-width: 430px; font-family: var(--sans); border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); padding: 0.7rem 0.85rem 0.75rem; }
+.spine { max-width: 430px; font-family: var(--sans); border: 1px solid var(--rule); border-radius: 0; background: var(--panel); padding: 0.7rem 0.85rem 0.75rem; }
 .spine .lbl { font-size: 0.66rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 0.5rem; }
 .spine .row { display: flex; flex-wrap: wrap; align-items: stretch; gap: 0.3rem; }
-.spine .term { display: flex; flex-direction: column; justify-content: center; gap: 0.1rem; padding: 0.3rem 0.5rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--field); min-width: 0; }
+.spine .term { display: flex; flex-direction: column; justify-content: center; gap: 0.1rem; padding: 0.3rem 0.5rem; border: 1px solid var(--rule); border-radius: 0; background: var(--field); min-width: 0; }
 .spine .term .t { font-size: 0.64rem; font-weight: 600; letter-spacing: 0.03em; line-height: 1.2; color: var(--ink-mute); }
 .spine .term .v { font-size: 0.92rem; font-weight: 600; line-height: 1.2; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .spine .op { align-self: center; font-size: 0.9rem; font-weight: 500; color: var(--ink-mute); font-variant-numeric: tabular-nums; }

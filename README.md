@@ -35,7 +35,7 @@ Neither `raw.githubusercontent.com` nor jsDelivr works as an alternative: both s
 
 - `noindex, nofollow`, so they never appear in search results on their own.
 - A standalone mode. Opened directly rather than in a frame, or framed with `?solo=1` (for a future library page), the page adds the class `solo` to `html`, which shows a header: "Thinking tool", the tool's name, a sentence on the question it answers, and "The thinking behind it is in" its note. Embedded in a note, the header stays hidden and the tool starts at its card. This replaced a redirect to the note on 2026-09-29.
-- Inter at 16px, matching the host site, so an exhibit reads as part of the page rather than an imported object. Only two families load: Inter and a mono for the working panel.
+- The host site's two faces, so an exhibit reads as part of the page rather than an imported object (style 5, 2026-12-11). Roboto Mono for labels, controls, figures and buttons; Zilla Slab for running text, slider sentences, readouts, chart labels and the big card figures, with lining figures. Near-white paper, dark ink, blue-black accent, square corners. Only these two families load.
 - Light and dark palettes, taken from the host page where it says, and from `prefers-color-scheme` where it does not.
 - A conditional ground. Sitting on the host's own background is what makes an exhibit read as part of the page, and it is only safe once the host has named its theme. Until then the frame paints its own ground and stands as a card. Without that, a frame following a dark machine on a light page puts dark panels and near-white figures on white, which is the one failure mode that makes an exhibit unreadable rather than merely unblended.
 - A `postMessage` pair with the host, handled by `AP_Notes/publish.js` in the vault. The frame announces itself on load and accepts `{publishTheme}` back; it reports its own height as `{instrument, height}` and the host sets the frame to match.
@@ -56,18 +56,20 @@ The floors are the tallest measured embedded render, a 351px column on a phone, 
 
 Remeasured 2026-11-02 for the four embedded tools, after the cards, working panels and speed control came out (method as below; the two unembedded tools keep their October figures). Before that, remeasured 2026-10-10 twice: once after the spine, ticker and run clock went in, and again after the readouts were cut back and the guides and working-panel essays came out. The figures below are the second pass, in a 351px iframe on the build machine, sweeping every tab, band, segment and both ends of every slider. Those renders come out a few per cent under a real phone's, which is why the attribute carries about 12% over the figure beside it.
 
+Remeasured 2026-12-11 for all ten after the restyle; every render sits under its attribute, so no Note needed changing.
+
 | File | 351px | Attribute | Was |
 |---|---|---|---|
-| `five-shapes.html` | 1124 | 1280 | 1240 |
-| `what-a-slip-costs.html` | 1028 | 1150 | 1220 |
-| `margin-or-growth.html` | 1575 | 1780 | 1660 |
-| `road-by-road.html` | 632 | 710 | 980 |
-| `the-cycle.html` | 1072 | 1200 | 1200 |
-| `checking-in.html` | 802 | 900 | 1060 |
-| `ten-projects.html` | 595 | 670 | new |
-| `one-person.html` | 726 | 815 | new |
-| `ordinary-months.html` | 456 | 515 | new |
-| `two-corners.html` | 572 | 640 | new |
+| `five-shapes.html` | 1123 | 1280 | 1240 |
+| `what-a-slip-costs.html` | 956 | 1150 | 1220 |
+| `margin-or-growth.html` | 1654 | 1780 | 1660 |
+| `road-by-road.html` | 672 | 710 | 980 |
+| `the-cycle.html` | 1075 | 1200 | 1200 |
+| `checking-in.html` | 755 | 900 | 1060 |
+| `ten-projects.html` | 592 | 670 | new |
+| `one-person.html` | 725 | 815 | new |
+| `ordinary-months.html` | 453 | 515 | new |
+| `two-corners.html` | 561 | 640 | new |
 
 The net of the 2026-10-10 changes was close to nothing: the prose that came out paid for the spine that went in. The 2026-11-02 pass took a further 130 to 230px out of three of the four.
 
